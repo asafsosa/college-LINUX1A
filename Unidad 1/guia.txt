@@ -1,0 +1,7 @@
+1.- Instalar Virtual Box en el sitio oficial de Oracle 
+2.- Instalar Ubuntu en la pagina oficial de Ubuntu 
+3.- Seleccionar archivo de Ubuntu en la VirtualBox 
+4.- Se configura la VirtualBox asignando recursos del Pc 
+5.- Se inicializa la VirtualBox
+5.- Se crea un usuario en Ubuntu y se le asigna la contraseña 
+
